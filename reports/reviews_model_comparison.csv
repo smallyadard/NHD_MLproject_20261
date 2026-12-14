@@ -1,0 +1,4 @@
+model,cv_MAE,MAE,RMSE,R2,best_params,time_s
+Ridge,1.2014,1.1937,1.525,0.7555,{'model__alpha': 1.0},125.1
+XGBoost,1.2618,1.2585,1.6138,0.7262,"{'model__learning_rate': 0.1, 'model__max_depth': 6, 'model__n_estimators': 400}",5364.2
+Random Forest,1.4186,1.4049,1.8134,0.6543,"{'model__max_depth': None, 'model__min_samples_leaf': 1}",16027.4
